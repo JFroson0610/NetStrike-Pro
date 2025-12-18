@@ -74,7 +74,7 @@ NetStrike Pro is **one of the most comprehensive and powerful stress testing pla
 - ✅ Difficult Slider CAPTCHA
 - ✅ Simple Slider CAPTCHA
 - ✅ Sliding Button CAPTCHA
-- ✅ Calculation CAPTCHA (YOLOv5 powered)
+- ✅ Calculation CAPTCHA (automated solver)
 
 **Cloudflare:**
 - ✅ Automatic challenge waiting
@@ -210,7 +210,7 @@ node main.js -u https://target-with-cdnfly.com -p proxies_all.txt -t 20 -r 15 -s
 ✅ CDNfly New - Difficult Slider CAPTCHA
 ✅ CDNfly New - Simple Slider CAPTCHA
 ✅ CDNfly New - Sliding Button CAPTCHA
-✅ CDNfly New - Calculation CAPTCHA (YOLOv5)
+✅ CDNfly New - Calculation CAPTCHA (automated solver)
 ✅ Cloudflare - Automatic challenge bypass
 ```
 
@@ -324,7 +324,7 @@ We are committed to continuous updates and improvements to NetStrike Pro:
 ### 📅 Planned
 - [ ] Mobile support (iOS/Android)
 - [ ] More CDN bypass techniques
-- [ ] AI-powered smart attack strategy optimization
+- [ ] Smart attack strategy optimization
 - [ ] Global proxy pool sharing system
 - [ ] Community contributor points system
 
@@ -361,7 +361,6 @@ But you must:
 NetStrike Pro integrates several excellent open-source projects. Special thanks to:
 
 - [MHDDoS](https://github.com/MatrixTM/MHDDoS) - Powerful DDoS tool
-- [YOLOv5](https://github.com/ultralytics/yolov5) - CAPTCHA image recognition
 - [Puppeteer](https://github.com/puppeteer/puppeteer) - Browser automation
 - [CDNfly Bypass](https://github.com/CoreTheBest/NewCdnfly_Bypass) - CDNfly bypass techniques
 - All maintainers of 140+ proxy sources 🙏

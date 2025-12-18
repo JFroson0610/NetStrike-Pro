@@ -96,7 +96,7 @@ All notable changes to this project will be documented in this file.
 
 ### v2.2 (预计 2025 Q3)
 
-- [ ] AI 智能攻击策略
+- [ ] 智能化攻击策略优化
 - [ ] 云端代理池服务
 - [ ] 更多验证码类型支持
 - [ ] 移动端支持

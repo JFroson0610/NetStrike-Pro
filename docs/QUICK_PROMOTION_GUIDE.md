@@ -82,8 +82,8 @@ Check it out: https://github.com/Hacker0458/NetStrike-Pro
 🛡️ Bypass Capabilities:
 • 7 CDNfly captcha types
 • Cloudflare auto-detection
-• YOLOv5 image recognition
-• Siamese AI matching
+• Automated image recognition pipeline
+• Template-based matching
 
 🌐 Proxy Automation:
 • 140+ GitHub sources
@@ -92,7 +92,7 @@ Check it out: https://github.com/Hacker0458/NetStrike-Pro
 
 ⭐ https://github.com/Hacker0458/NetStrike-Pro
 
-#SecurityTools #HTTP2 #AI
+#SecurityTools #HTTP2
 ```
 
 ### Day 3 - 用例展示
@@ -285,8 +285,8 @@ CDNfly blocking you?
 NetStrike Pro handles 7 captcha types:
 1. Numerical calculation
 2. Difficult text selection
-3. Block recognition (YOLOv5)
-4. Siamese matching
+3. Block recognition (template matching)
+4. Image similarity matching
 5. Cloudflare challenges
 6. WAF bypass
 7. Anti-bot detection
@@ -295,7 +295,7 @@ All automated! 🤖
 
 https://github.com/Hacker0458/NetStrike-Pro
 
-#BypassTips #AI
+#BypassTips
 ```
 
 ### 对比推文系列
@@ -313,7 +313,7 @@ Traditional tools:
 NetStrike Pro:
 ✅ 60+ methods
 ✅ Auto proxy (140+ sources)
-✅ Smart AI bypass
+✅ Automated bypass workflows
 ✅ 100% FREE
 ✅ Fully open source
 
@@ -411,7 +411,7 @@ Title: [Tool] NetStrike Pro - Open Source Stress Testing Platform with 500K+ QPS
 I've been working on NetStrike Pro, a comprehensive stress testing platform that combines:
 
 - 60+ Layer 4/7 attack methods
-- Smart captcha bypass (7 types) with YOLOv5 + Siamese AI
+- Smart captcha bypass (7 types) with automated recognition
 - Automated proxy management (140+ sources)
 - HTTP/2 multiplexing for 500K+ QPS
 - Fully open source (MIT License)
