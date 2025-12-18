@@ -65,7 +65,7 @@
 ### 方案 5: 数据驱动型
 ```
 ⚡ Built: NetStrike Pro (500K+ QPS)
-🛡️ 60+ Attack Methods | 7 AI Bypasses
+🛡️ 60+ Attack Methods | 7 Captcha Bypasses
 💻 Open Source Security Researcher
 🌐 github.com/Hacker0458/NetStrike-Pro
 ```
@@ -143,14 +143,14 @@ Security Researcher & Open Source Developer
 • NetStrike Pro - Comprehensive Stress Testing Platform
   - 500K+ QPS on cloud infrastructure
   - 60+ attack methods (Layer 4/7)
-  - Smart captcha bypass with AI
+  - Smart captcha bypass automation
   - 140+ automated proxy sources
   
 🔧 Technical Skills:
 • Languages: Python, Node.js, JavaScript, Bash
 • Technologies: HTTP/2, WebSocket, Socket Programming
 • Security: Penetration Testing, Load Testing, Bypass Techniques
-• AI/ML: YOLOv5, Siamese Networks
+• Automation: Puppeteer, image processing
 
 🌟 Open Source Contributions:
 • NetStrike Pro (Creator & Maintainer)
@@ -181,7 +181,7 @@ Security Researcher & Open Source Developer
 
 - 🔥 **500K+ QPS** - Industry-leading performance
 - 🎯 **60+ Methods** - Layer 4 & Layer 7 attacks
-- 🤖 **Smart Bypass** - 7 captcha types with AI
+- 🤖 **Smart Bypass** - 7 captcha types with automated solvers
 - 🌐 **Bilingual** - English & Chinese support
 - 💝 **100% Free** - MIT License
 
@@ -194,7 +194,7 @@ Security Researcher & Open Source Developer
 ```text
 Languages:  Python, JavaScript, Node.js, Bash
 Focus:      Security Research, Automation, Performance Optimization
-Tools:      HTTP/2, WebSocket, AI/ML, Cloud Infrastructure
+Tools:      HTTP/2, WebSocket, Image Processing, Cloud Infrastructure
 ```
 
 ### 📫 Get in Touch

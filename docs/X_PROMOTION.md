@@ -15,7 +15,7 @@
 ```
 🛡️ Security Researcher | 安全研究员
 ⚡ NetStrike Pro Creator - GitHub最强压测平台
-🔥 500K+ QPS | 60+ Attack Methods | AI Bypass
+🔥 500K+ QPS | 60+ Attack Methods | Smart Bypass
 💻 Ethical Hacking Tools | 合法安全测试
 🌐 https://github.com/Hacker0458/NetStrike-Pro
 ```
@@ -73,7 +73,7 @@ Why it's different:
 🛡️ Smart Bypass
    → 7 CDNfly captcha types
    → Cloudflare auto-detection
-   → YOLOv5 + Siamese AI
+   → Automated recognition pipeline
 
 🤖 Full Automation
    → 140+ proxy sources
@@ -104,8 +104,8 @@ Layer 4: SYN, UDP, TCP, DNS, NTP, Memcached...
 🔓 Captcha Bypass:
 • Numerical calculation
 • Difficult text selection
-• Block recognition (YOLOv5)
-• Siamese matching
+• Block recognition (template matching)
+• Image similarity matching
 • Cloudflare challenges
 
 📦 Proxy Management:

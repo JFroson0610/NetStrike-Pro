@@ -67,8 +67,8 @@ Perfect for security researchers & pen testers!
 • 500K+ QPS achieved
 
 🛡️ Smart Bypass:
-• YOLOv5 image recognition
-• Siamese AI matching
+• Automated image recognition
+• Similarity matching
 • 7 captcha types
 
 🤖 Full Automation:
@@ -78,7 +78,7 @@ Perfect for security researchers & pen testers!
 
 ⭐ https://github.com/Hacker0458/NetStrike-Pro
 
-#HTTP2 #AI #Automation
+#HTTP2 #Automation
 ```
 
 **Day 3 - 用例**:
@@ -163,7 +163,7 @@ Join the revolution! 🚀
 ║                                               ║
 ║  📊 Performance       500K+ QPS               ║
 ║  🎯 Methods          60+ Types               ║
-║  🤖 Bypass           7 AI Models             ║
+║  🤖 Bypass           7 Recognition Modules   ║
 ║  🌐 Proxy Sources    140+                    ║
 ║                                               ║
 ║  ⭐ Star on GitHub ⭐                         ║
@@ -189,7 +189,7 @@ Join the revolution! 🚀
 
 ### 技术类标签
 ```
-#PenTesting #EthicalHacking #SecurityTools #HTTP2 #AI #Automation
+#PenTesting #EthicalHacking #SecurityTools #HTTP2 #Automation
 ```
 
 ### 平台类标签
